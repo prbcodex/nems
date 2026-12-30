@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#090d24">
+  <title>Our Little New Year World</title>
+  <meta name="description" content="A dreamy, interactive New Year world. Explore the islands, dance under the stars, and add your own photo.">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main id="experience">
+    <div id="scene-wrap" aria-label="Interactive 3D New Year world">
+      <canvas id="world"></canvas>
+      <div class="vignette"></div>
+      <header class="topbar">
+        <div class="brand"><span class="brand-mark">✦</span><span>OUR LITTLE WORLD</span></div>
+        <div class="top-actions">
+          <button class="glass-btn" id="help-btn" aria-label="Show controls">?</button>
+          <button class="glass-btn" id="sound-btn" aria-label="Toggle ambient sound">♫</button>
+          <button class="glass-btn" id="fullscreen-btn" aria-label="Toggle fullscreen">⛶</button>
+        </div>
+      </header>
+      <section class="hero-copy" id="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> A WORLD MADE OF MEMORIES</p>
+        <h1 id="main-title">A little more magic,<br><em>a little more us.</em></h1>
+        <p class="subline" id="subline">Wander through our own little universe.</p>
+        <button class="primary-btn" id="explore-btn">Step into the world <span>↗</span></button>
+      </section>
+      <div class="scene-caption" id="scene-caption">
+        <span class="caption-kicker">NOW EXPLORING</span>
+        <strong id="caption-title">Moonlit Island</strong>
+        <span id="caption-subtitle">Follow the lights across the water</span>
+      </div>
+      <nav class="destination-dock" aria-label="World destinations">
+        <button class="destination active" data-destination="island"><span class="dest-icon">⌂</span><span>Island</span></button>
+        <button class="destination" data-destination="gallery"><span class="dest-icon">▧</span><span>Memories</span></button>
+        <button class="destination" data-destination="dance"><span class="dest-icon">♫</span><span>Dance</span></button>
+        <button class="destination" data-destination="ferris"><span class="dest-icon">◉</span><span>Ferris wheel</span></button>
+        <button class="destination" data-destination="finale"><span class="dest-icon">✧</span><span>Finale</span></button>
+      </nav>
+      <div class="movement-hint" id="movement-hint"><span class="mouse-icon">⌖</span> Drag to look <i>·</i> WASD / arrows to move <i>·</i> Scroll to zoom</div>
+      <div class="touch-controls" id="touch-controls" aria-label="Touch movement controls">
+        <button data-move="forward" aria-label="Move forward">▲</button>
+        <div><button data-move="left" aria-label="Move left">◀</button><button data-move="back" aria-label="Move back">▼</button><button data-move="right" aria-label="Move right">▶</button></div>
+      </div>
+      <div class="right-tools">
+        <button class="tool-btn" id="photo-btn"><span>▣</span><small>Add your photo</small></button>
+        <button class="tool-btn" id="reset-btn"><span>⟳</span><small>Reset view</small></button>
+      </div>
+      <input id="photo-input" type="file" accept="image/*" hidden>
+      <div class="photo-toast" id="photo-toast" role="status">Your photo is now part of the world ✦</div>
+      <div class="help-panel" id="help-panel" hidden>
+        <button class="close-help" id="close-help" aria-label="Close help">×</button>
+        <p class="eyebrow">HOW TO EXPLORE</p>
+        <h2>Move around. Look closer.</h2>
+        <div class="help-row"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>Walk through the world</span></div>
+        <div class="help-row"><kbd>←</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>→</kbd><span>Or use arrow keys</span></div>
+        <div class="help-row"><kbd>DRAG</kbd><span>Move your mouse or finger to look around</span></div>
+        <div class="help-row"><kbd>SCROLL</kbd><span>Zoom in and out</span></div>
+        <div class="help-row"><kbd>TOUCH</kbd><span>Use the on-screen pad to walk on mobile</span></div>
+      </div>
+      <div class="loading-screen" id="loading-screen">
+        <div class="loading-star">✦</div>
+        <p>MAKING A LITTLE MAGIC</p>
+        <div class="loading-track"><span></span></div>
+      </div>
+      <div class="bottom-note">BEST EXPERIENCED WITH SOUND OFF · TAKE YOUR TIME</div>
+    </div>
+  </main>
+  <script type="module" src="/world.js"></script>
+</body>
+</html>
